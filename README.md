@@ -16,13 +16,10 @@ The center of the title bar belongs to the playing track. The browsing area rema
 </tr>
 </table>
 
-![Silver wallpaper with curved metallic reflections](assets/previews/silver.jpg)
-
-*The silver background artwork. The finished theme adds sage reflections and uses a softened version behind the player controls.*
-
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Implementation](#implementation)
 1. [A listening session in the finished layout](#a-listening-session-in-the-finished-layout)
 1. [How the glass is rendered](#how-the-glass-is-rendered)
 1. [A title bar that behaves like part of the window](#a-title-bar-that-behaves-like-part-of-the-window)
@@ -30,6 +27,14 @@ The center of the title bar belongs to the playing track. The browsing area rema
 1. [Compatibility and review after an update](#compatibility-and-review-after-an-update)
 
 </details>
+
+## Implementation
+
+| Technology | Role |
+| --- | --- |
+| CSS and Spicetify | The stylesheet shapes the library, player and navigation surfaces. The INI palette supplies text, highlight and background colors. |
+| JavaScript | The custom title bar follows playback and handles clicks, dragging and window controls. |
+| Python and C++ | On KDE, an optional Python helper forwards move and resize requests to X11. A separate C++ effect rounds the window corners in KWin. |
 
 ## A listening session in the finished layout
 
