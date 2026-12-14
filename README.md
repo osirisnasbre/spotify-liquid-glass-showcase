@@ -16,6 +16,10 @@ The center of the title bar belongs to the playing track. The browsing area rema
 </tr>
 </table>
 
+![Spotify artist page with glass playback controls and the Popular track list](assets/previews/artist-controls.png)
+
+*The play, shuffle and follow controls sit directly over the glass surface on the artist page.*
+
 <details>
 <summary><strong>Contents</strong></summary>
 
