@@ -16,6 +16,10 @@ The center of the title bar belongs to the playing track. The browsing area rema
 </tr>
 </table>
 
+![Silver wallpaper with curved metallic reflections](assets/previews/silver.jpg)
+
+*The silver background artwork. The finished theme adds sage reflections and uses a softened version behind the player controls.*
+
 <details>
 <summary><strong>Contents</strong></summary>
 
